@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+      
+      <defs>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="28" result="blur"/>
+        </filter>
+        <linearGradient id="gradBlue" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#60a5fa"/>
+          <stop offset="100%" stop-color="#2563eb"/>
+        </linearGradient>
+        <linearGradient id="gradCyan" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#22d3ee"/>
+          <stop offset="100%" stop-color="#06b6d4"/>
+        </linearGradient>
+      </defs>
+    
+      
+      <g filter="url(#glow)">
+        <rect x="450" y="170" rx="36" ry="36" width="300" height="200" fill="#3b82f6"/>
+        <path d="M 640 370 L 610 400 L 660 375 Z" fill="#3b82f6"/>
+      </g>
+    
+      
+      <g font-family="Inter, Poppins, Segoe UI, system-ui, -apple-system, Arial" font-weight="700" font-size="128" fill="#0f172a">
+        <text x="260" y="360" letter-spacing="0.5">Hell</text>
+        <text x="760" y="360" letter-spacing="0.5">Hub</text>
+      </g>
+      <g transform="translate(640,300)">
+        <circle r="80" fill="none" stroke="#1f2937" stroke-width="18"/>
+        <g>
+          <path d="M 0 -80 A 80 80 0 0 1 69.28 -40" stroke="url(#gradBlue)" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <path d="M 69.28 -40 A 80 80 0 0 1 80 0" stroke="url(#gradCyan)" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <path d="M 80 0 A 80 80 0 0 1 69.28 40" stroke="url(#gradBlue)" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <path d="M 69.28 40 A 80 80 0 0 1 0 80" stroke="url(#gradCyan)" stroke-width="18" fill="none" stroke-linecap="round"/>
+        </g>
+        <circle r="56" fill="transparent"/>
+      </g>
+    
+      
+      <path d="M 560 400 C 620 460, 720 460, 820 400" fill="none" stroke="#64748b" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+    
+    </svg>
